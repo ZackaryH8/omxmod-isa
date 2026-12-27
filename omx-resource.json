@@ -1,9 +1,14 @@
 {
   "id": "intelligent-speed-assistance",
   "name": "Intelligent Speed Assistance",
+  "description": "Reads map speed limits and progressively caps accelerator input as the bus approaches them. Shows the current limit and status on the HUD; it does not brake the bus.",
   "version": "1.0.2",
   "apiVersion": "2.1",
-  "permissions": [ "vehicle.control", "ui.hud", "storage" ],
+  "permissions": [
+    "vehicle.control",
+    "ui.hud",
+    "storage"
+  ],
   "configuration": {
     "enabled": true,
     "speedUnit": "mph",
@@ -12,5 +17,7 @@
     "showHud": true,
     "roadDataGraceSeconds": 5.0
   },
-  "client": { "assembly": "IntelligentSpeedAssistance.dll" }
+  "client": {
+    "assembly": "IntelligentSpeedAssistance.dll"
+  }
 }
